@@ -127,7 +127,7 @@ export default function Home() {
               ...styles.heroSubtitle,
               fontSize: isMobile ? '16px' : '18px'
             }}>
-              مع مستر بيشوي، رحلتك نحو التفوق تبدأ من هنا
+              مع مستر بيشوي مالك، رحلتك نحو التفوق تبدأ من هنا
             </p>
 
             <p style={{
