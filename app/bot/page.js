@@ -83,7 +83,7 @@ export default function BotPage() {
       {
         id: 1,
         role: 'bot',
-        content: '🧑‍🏫 **مرحبا! أنا Almny Alolom AI**\n\n   المساعد الذكر موقوف مؤقتا للاصلاحات وسوف يتم تشغيله قريبا'
+        content: '🧑‍🏫 **مرحبا! أنا Almny Alolom AI**\n\n   المساعد الذكى موقوف مؤقتا للاصلاحات وسوف يتم تشغيله قريبا'
       }
     ]);
   }, []);
